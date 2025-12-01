@@ -1,50 +1,40 @@
-# Welcome to your Expo app 👋
+# Awake
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile desenvolvido com **React Native + Expo + TypeScript**, criado para ajudar você a equilibrar **sono, cochilos e consumo de cafeína** de forma simples e inteligente.
+O Awake permite registrar noites de sono, cochilos, xícaras de café e acompanhar sua energia diária, além de enviar lembretes úteis para melhorar sua rotina.
 
-## Get started
+---
 
-1. Install dependencies
+## 📌 Resumo do App
 
-   ```bash
-   npm install
-   ```
+O Awake centraliza informações essenciais do seu dia, como horas dormidas, quantidade de cafeína consumida e sugestões de descanso.  
+Com gráficos, lembretes e um perfil personalizável, o app ajuda você a manter hábitos melhores de sono e energia.
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Funcionalidades
 
-In the output, you'll find options to open the app in a
+- **Dashboard diário** com energia estimada, sono, cochilos e café.
+- **Registro de sono** com histórico e cálculo de horas dormidas.
+- **Cochilos inteligentes** com estimativa automática de horário ideal.
+- **Controle de cafeína** com bebidas configuráveis, gráficos e meta diária.
+- **Histórico geral** (sono, cochilos, cafeína).
+- **Perfil do usuário**: sono ideal, horários, bebida favorita e preferências.
+- **Notificações inteligentes** (sono, cafeína e lembretes úteis).
+- **Interface moderna** com componentes reutilizáveis e suporte a dark mode.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🏃 Como executar o projeto
 
-## Get a fresh project
+A seguir estão **todas as formas de rodar o projeto** (Expo, Web e APK), diretamente neste README.
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
-```
+## ▶️ Como executar
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Como rodar: instale dependências com `npm install` ou `yarn`. Para iniciar o app no modo Expo, execute `npx expo start` e abra com o app Expo Go no celular ou pressione `a` para abrir no emulador Android.
 
-## Learn more
+Versão web: execute `npx expo start --web` ou pressione `w` no terminal do Expo.
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Gerar APK: para build local, use `npx expo prebuild` e depois `npx expo run:android` (APK estará em android/app/build/outputs). Para build via EAS, instale com `npm install -g eas-cli`, configure com `eas build:configure` e gere o APK com `eas build -p android --profile production`.
