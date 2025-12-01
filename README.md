@@ -25,6 +25,21 @@ Com gráficos, lembretes e um perfil personalizável, o app ajuda você a manter
 
 ---
 
+
+<h2>📸 Telas do Projeto</h2>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px;">
+  <img src="https://raw.githubusercontent.com/SamiraSantos/Awake/master/WhatsApp%20Image%202025-12-01%20at%2019.13.08.jpeg" width="230">
+  <img src="https://raw.githubusercontent.com/SamiraSantos/Awake/master/WhatsApp%20Image%202025-12-01%20at%2019.13.09%20(1).jpeg" width="230">
+  <img src="https://raw.githubusercontent.com/SamiraSantos/Awake/master/WhatsApp%20Image%202025-12-01%20at%2019.13.09%20(2).jpeg" width="230">
+  <img src="https://raw.githubusercontent.com/SamiraSantos/Awake/master/WhatsApp%20Image%202025-12-01%20at%2019.13.09%20(3).jpeg" width="230">
+  <img src="https://raw.githubusercontent.com/SamiraSantos/Awake/master/WhatsApp%20Image%202025-12-01%20at%2019.13.09%20(4).jpeg" width="230">
+  <img src="https://raw.githubusercontent.com/SamiraSantos/Awake/master/WhatsApp%20Image%202025-12-01%20at%2019.13.09.jpeg" width="230">
+  <img src="https://raw.githubusercontent.com/SamiraSantos/Awake/master/WhatsApp%20Image%202025-12-01%20at%2019.13.20.jpeg" width="230">
+</div>
+
+---
+
 ## 🏃 Como executar o projeto
 
 A seguir estão **todas as formas de rodar o projeto** (Expo, Web e APK), diretamente neste README.
